@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Establece el set de caracteres a UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Configuración inicial para la responsividad -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Clone</title>
+    <!-- Iconos de google -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <!-- Importar la hoja de estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="contenedor">
+        <img class="logo"
+             src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
+             alt="Google">
+        <form id="formulario">
+            <div class="barra-busqueda">
+                <span class="material-icons lupa">search</span>
+                <input type="text"
+                       id="busqueda"
+                       aria-label="Buscar en Google"
+                       autocomplete="off"
+                       required>
+                <span class="material-icons microfono">mic</span>
+            </div>
+            <div class="botones">
+                <button type="submit">Buscar con Google</button>
+                <button type="submit">Me siento con suerte</button>
+            </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
